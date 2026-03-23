@@ -58,6 +58,10 @@ These can be used for simple pagination chaining
 
 ## Requirements
 
+Currently built with **Swift 4.0**.
+
+> **TODO:** Migrate to Swift 6 in a future release.
+
 ## Installation
 
 IceAndFireKit is available through [CocoaPods](http://cocoapods.org). To install
